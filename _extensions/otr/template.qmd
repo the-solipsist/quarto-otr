@@ -1,0 +1,91 @@
+---
+title: "Presentation title"
+subtitle: "Subheading"
+author: "Presenters"
+format: otr-revealjs
+---
+
+## Table of Contents {.toc}
+
+1. Introduction
+2. Heading
+3. Heading
+4. Heading
+5. Conclusion
+
+<!-- p5–8 -->
+# Section Header 1 {.section-green}
+
+# Section Header 2 {.section-pink}
+
+# Section Header 3 {.section-purple}
+
+# Section Header 4
+
+<!-- p28 -->
+## Heading
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse tincidunt ex turpis, vel auctor tortor volutpat et. Vestibulum mauris dui, lobortis quis leo vel, cursus vehicula libero. Maecenas ipsum justo, tristique eu enim at, maximus porttitor lorem. Curabitur vehicula pharetra mi in mollis. Aliquam erat volutpat. Phasellus non congue sem. Aliquam et eros eu nulla tincidunt tristique ac non dui. Proin at ultricies velit, vel tempus augue.
+
+<!-- p9 -->
+## Heading {.orbs}
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse tincidunt ex turpis, vel auctor tortor volutpat et. Vestibulum mauris dui, lobortis quis leo vel, cursus vehicula libero. Maecenas ipsum justo, tristique eu enim at, maximus porttitor lorem. Curabitur vehicula pharetra mi in mollis. Aliquam erat volutpat. Phasellus non congue sem. Aliquam et eros eu nulla tincidunt tristique ac non dui. Proin at ultricies velit, vel tempus augue.
+
+<!-- p10 -->
+## Heading {.heading-orb}
+
+:::: {.columns}
+::: {.column width="45%"}
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse tincidunt ex turpis, vel auctor tortor volutpat et. Vestibulum mauris dui, lobortis quis leo vel, cursus vehicula libero. Maecenas ipsum justo, tristique eu enim at, maximus porttitor lorem. Curabitur vehicula pharetra mi in mollis. Aliquam erat volutpat. Phasellus non congue sem. Aliquam et eros eu nulla tincidunt tristique ac non dui. Proin at ultricies velit, vel tempus augue.
+:::
+::: {.column width="10%"}
+:::
+::: {.column width="45%"}
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse tincidunt ex turpis, vel auctor tortor volutpat et. Vestibulum mauris dui, lobortis quis leo vel, cursus vehicula libero. Maecenas ipsum justo, tristique eu enim at, maximus porttitor lorem. Curabitur vehicula pharetra mi in mollis. Aliquam erat volutpat. Phasellus non congue sem. Aliquam et eros eu nulla tincidunt tristique ac non dui. Proin at ultricies velit, vel tempus augue.
+:::
+::::
+
+<!-- p12 -->
+## Heading {.orbs-alt}
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse tincidunt ex turpis, vel auctor tortor volutpat et. Vestibulum mauris dui, lobortis quis leo vel, cursus vehicula libero. Maecenas ipsum justo, tristique eu enim at, maximus porttitor lorem. Curabitur vehicula pharetra mi in mollis. Aliquam erat volutpat. Phasellus non congue sem. Aliquam et eros eu nulla tincidunt tristique ac non dui. Proin at ultricies velit, vel tempus augue.
+
+<!-- p18 -->
+## Heading {.feature-left}
+
+Curabitur lacinia metus quis sem facilisis finibus. Curabitur aliquet aliquet nisi consequat ultrices.
+
+Nam bibendum pretium dolor. Suspendisse iaculis est justo, ac tempus neque iaculis sit amet.
+
+Pellentesque pretium auctor hendrerit. Nunc placerat, risus nec viverra ultricies, lectus eros sagittis velit, a euismod nibh lacus sed tellus
+
+<!-- p17 -->
+## Heading {.feature-right}
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse tincidunt ex turpis, vel auctor tortor volutpat et. Vestibulum mauris dui, lobortis quis leo vel, cursus vehicula libero. Maecenas ipsum justo, tristique eu enim at, maximus porttitor lorem. Curabitur vehicula pharetra mi in mollis. Aliquam erat volutpat. Phasellus non congue sem. Aliquam et eros eu nulla tincidunt tristique ac non dui. Proin at ultricies velit, vel tempus augue.
+
+<!-- p26 -->
+## 3 points overview {.overview}
+
+::: {.points}
+1. **Title here** There are many variations of passages of Lorem.
+2. **Title here** There are many variations of passages of Lorem.
+3. **Title here** There are many variations of passages of Lorem.
+:::
+
+<!-- p24 -->
+## Heading {.panel-right}
+
+Maecenas ipsum justo, tristique eu enim at, maximus porttitor lorem. Curabitur vehicula pharetra mi in mollis. Aliquam erat volutpat. Phasellus non congue sem. Aliquam et eros eu nulla tincidunt tristique ac non dui. Proin at ultricies velit, vel tempus augue.
+
+::: {.panel}
+:::
+
+<!-- p25 -->
+## Heading {.panel-left}
+
+Maecenas ipsum justo, tristique eu enim at, maximus porttitor lorem. Curabitur vehicula pharetra mi in mollis. Aliquam erat volutpat. Phasellus non congue sem. Aliquam et eros eu nulla tincidunt tristique ac non dui. Proin at ultricies velit, vel tempus augue.
+
+::: {.panel}
+:::

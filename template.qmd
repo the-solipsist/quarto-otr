@@ -1,0 +1,74 @@
+---
+title: "Paper Title for the Open Technology Research Symposium"
+author:
+  - id: first
+    name:
+      given: "First"
+      family: "Author"
+    email: "first.author@example.org"
+    orcid: 0000-0000-0000-0000
+    attributes:
+      corresponding: true
+    affiliations:
+      - ref: aff1
+  - id: second
+    name:
+      given: "Second"
+      family: "Author"
+    email: "second.author@example.org"
+    affiliations:
+      - ref: aff1
+      - ref: aff2
+affiliations:
+  - id: aff1
+    name: "Research Institute"
+    city: "Brussels"
+    country: "Belgium"
+  - id: aff2
+    name: "University Department"
+    city: "Barcelona"
+    country: "Spain"
+date: 2026-11-30
+keywords:
+  - open technology
+  - open source
+  - public policy
+abstract: |
+  A concise summary of the paper's research question, methods, and key findings
+  for the Open Technology Research (OTR) Symposium Conference Proceedings.
+format:
+  otr-typst: default
+  otr-docx: default
+---
+
+## Introduction
+
+This template demonstrates the Quarto proceedings formats (`otr-typst` and `otr-docx`) for the Open Technology Research (OTR) Symposium.
+
+## Background
+
+Standard Markdown, citations, tables, and figures work across both Typst PDF and Word DOCX outputs.
+
+| Column A | Column B |
+|:---------|:---------|
+| Item 1   | Description 1 |
+| Item 2   | Description 2 |
+
+: Example table. {#tbl-example}
+
+## Conclusion
+
+Summary of findings and future work.
+
+## Acknowledgements {.unnumbered}
+
+Funding and collaborator acknowledgements.
+
+## Contribution Statement {.unnumbered}
+
+Description of each author's contributions.
+
+## References {.unnumbered}
+
+::: {#refs}
+:::
